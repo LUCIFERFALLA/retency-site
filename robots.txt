@@ -1,4 +1,4 @@
-# Retency Media — robots.txt
+# Retency Media · robots.txt
 # All crawlers welcome. Brand assets (logo, OG image, favicon) are public.
 
 User-agent: *
@@ -16,6 +16,9 @@ User-agent: GPTBot
 Allow: /
 
 User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: OAI-AdsBot
 Allow: /
 
 User-agent: ChatGPT-User
