@@ -34,6 +34,7 @@ Tagline: Growth is luck. Luck is engineered.
 - [Growth Retainer](https://retency.in/growth-retainer): Always-on creative engine; creative-only or creative-plus-performance (Meta and Google Ads) tracks.
 - [Pricing](https://retency.in/pricing): AI ad creative pricing. Per-video ₹5,000 to ₹15,000; creative-only and creative-plus-performance retainer tracks.
 - [Case Studies](https://retency.in/work): SuperMoney, SHEIN, Flipkart, XTEP, Shivora Ghee, Parv Essentials, Enorex, and Manak Petroleum.
+- [Ashwathama](https://retency.in/ashwathama): Retency's second original anime series, based on Ashwatthama, the son of Drona in the Mahabharata. Releasing January 2027; platform to be announced.
 - [Swarajya](https://retency.in/swarajya): India's first AI anime, a Retency original based on the life of Chhatrapati Shivaji Maharaj.
 - [Contact](https://retency.in/#contact): Project inquiries, reply within 24 hours. Email team@retency.in, WhatsApp +91 98804 53875.
 
@@ -43,6 +44,8 @@ Tagline: Growth is luck. Luck is engineered.
 
 ## Blog
 
+- [ChatGPT Ads in India: How They Work](https://retency.in/blog/chatgpt-ads-india): ChatGPT ads went live in India in late August 2026 for logged-in adults on the Free and Go plans. Covers the 725 INR minimum daily budget, CPM and CPC billing, contextual targeting, ad formats and specs, and what brands should test.
+- [Indian Mythology Anime in 2026](https://retency.in/blog/indian-mythology-anime-2026): Every Indian mythology anime and animated series of 2025 and 2026 (Kurukshetra, Mahabharat: Ek Dharmayudh, Karna the Guardian, The Legend of Karna), which use AI, and Retency's upcoming Ashwathama.
 - [Google AI Mode Ads in India: What Brands Should Change Now](https://retency.in/blog/google-ai-mode-ads-india): Google announced on 28 October 2026 that ads in AI Mode are scaling to India. Existing Search, Shopping and Performance Max campaigns are automatically eligible and cannot opt out separately. Covers formats, the AI explainer advertisers cannot edit, and what to fix in feeds, creative and pages.
 - [AI Ad Labelling Rules in India (2026)](https://retency.in/blog/ai-ad-labelling-rules-india): What the ASCI guideline dated 17 September 2026 requires from advertisers using AI-generated content, what MeitY's amended IT Rules require from platforms, when a label is mandatory, when none is needed, and what is banned even with a label.
 - [AI Animation Studio vs Traditional Animation Studio in India (2026)](https://retency.in/blog/ai-animation-studio-vs-traditional): How the two production models differ on cost structure, timelines, character consistency, and where each one still wins. Includes a side-by-side comparison table.
@@ -62,5 +65,6 @@ Tagline: Growth is luck. Luck is engineered.
 - Shivora Ghee: built end to end from launch, reaching roughly ₹80 CAC via creative plus Meta media.
 - SHEIN: 24-hour ad turnarounds during the Slay Sale.
 - Maker of Swarajya, India's first AI-generated anime series.
+- Next original: Ashwathama, an anime series based on the Mahabharata's Ashwatthama, releasing January 2027 (platform to be announced).
 
 Sitemap: https://retency.in/sitemap.xml

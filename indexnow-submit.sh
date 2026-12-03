@@ -24,8 +24,11 @@ read -r -d '' PAYLOAD <<JSON || true
     "https://${HOST}/pricing",
     "https://${HOST}/work",
     "https://${HOST}/swarajya",
+    "https://${HOST}/ashwathama",
     "https://${HOST}/ai-ads-in-india",
     "https://${HOST}/blog",
+    "https://${HOST}/blog/chatgpt-ads-india",
+    "https://${HOST}/blog/indian-mythology-anime-2026",
     "https://${HOST}/blog/google-ai-mode-ads-india",
     "https://${HOST}/blog/ai-ad-labelling-rules-india",
     "https://${HOST}/blog/ai-animation-studio-vs-traditional",
@@ -33,7 +36,9 @@ read -r -d '' PAYLOAD <<JSON || true
     "https://${HOST}/blog/ai-ads-cost-india",
     "https://${HOST}/blog/ai-ads-vs-agency",
     "https://${HOST}/blog/24-hour-ad-turnaround",
-    "https://${HOST}/blog/ai-anime-india-swarajya"
+    "https://${HOST}/blog/ai-anime-india-swarajya",
+    "https://${HOST}/privacy",
+    "https://${HOST}/terms"
   ]
 }
 JSON
