@@ -764,3 +764,30 @@ html.sx .spot-end:not([hidden]) > *:nth-child(n+4) { animation-delay: .24s; }
 /* difference: with no slider, the two cards fill the column */
 .ba-main:has(.ba[hidden]) .ba-cols { margin-top: 0; }
 @media (min-width: 960px) { .ba-grid:has(.ba[hidden]) { grid-template-columns: 1fr 340px; align-items: center; } }
+
+/* ---------- who: one aligned grid. Desktop: clip on the left, cards and the big line on the right.
+   Phone: cards, clip, line, button, all full width. ---------- */
+.who { grid-template-columns: 1fr; gap: 12px; align-items: stretch; }
+.who-col { padding: 28px 24px; }
+.who-reel .frame { width: 100%; max-width: none; margin: 0; }
+.who-big { margin-top: 36px; font-size: clamp(44px, 11vw, 64px); }
+.who-cta { margin-top: 20px; }
+@media (min-width: 900px) {
+  .who {
+    grid-template-columns: minmax(260px, 320px) 1fr 1fr;
+    grid-template-areas: "reel yes no" "reel big big" "reel cta cta";
+    grid-template-rows: auto auto 1fr;
+    column-gap: 16px; row-gap: 0; align-items: start;
+  }
+  .who-yes { grid-area: yes; align-self: stretch; }
+  .who-no { grid-area: no; align-self: stretch; }
+  .who-reel { grid-area: reel; }
+  .who-big { grid-area: big; margin-top: 44px; font-size: clamp(48px, 5vw, 76px); }
+  .who-cta { grid-area: cta; margin-top: 24px; }
+  .who-col { padding: 32px 28px; }
+}
+/* who clip: the play button sits in the empty lower part, not on top of the poster's text */
+.who-reel .play { place-items: end center; padding-bottom: 16%; }
+/* phone legibility: nothing under 10.5px */
+.topbar-tag { font-size: 10.5px; letter-spacing: .24em; }
+.plan-tag { font-size: 11px; }
