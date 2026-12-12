@@ -390,6 +390,62 @@
     }).catch(function () {});
   }
 
+  /* ---------- pop-ups: real reviews (permission: true) and true facts from academy.config.json ---------- */
+  function setupToasts() {
+    if (!window.fetch || !document.body) return;
+    var get = function (u, fb) { return fetch(u, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : fb; }).catch(function () { return fb; }); };
+    Promise.all([get(REVIEWS_URL, []), get(CONFIG_URL, {})]).then(function (res) {
+      var reviews = (Array.isArray(res[0]) ? res[0] : []).filter(function (r) { return r && r.permission === true && r.name && r.text; });
+      var facts = (res[1] && Array.isArray(res[1].popups) ? res[1].popups : []).filter(function (f) { return typeof f === 'string' && f.trim(); });
+      var items = [];
+      var days = Math.ceil((DEADLINE - Date.now()) / 86400000);
+      if (days > 0) items.push({ fact: days === 1 ? 'Founding price ends tomorrow, 15 Jan.' : 'Founding price ends in ' + days + ' days. Founding members keep their price.' });
+      // reviews and facts take turns so the same kind never shows twice in a row
+      var r = reviews.slice().sort(function () { return Math.random() - 0.5; });
+      var f = facts.slice();
+      while (r.length || f.length) { if (r.length) items.push({ review: r.shift() }); if (f.length) items.push({ fact: f.shift() }); }
+      if (!items.length) return;
+
+      var box = document.createElement('aside');
+      box.className = 'toast'; box.setAttribute('role', 'status'); box.setAttribute('aria-live', 'polite');
+      var body = document.createElement('div'); body.className = 'toast-body';
+      var x = document.createElement('button'); x.className = 'toast-x'; x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
+      box.appendChild(body); box.appendChild(x); document.body.appendChild(box);
+
+      var i = 0, shown = 0, MAX = 8, timer = null, stopped = false;
+      function fill(it) {
+        body.textContent = '';
+        if (it.review) {
+          var rv = it.review;
+          var ini = document.createElement('span'); ini.className = 'toast-ini'; ini.setAttribute('aria-hidden', 'true');
+          ini.textContent = String(rv.name).trim().charAt(0).toUpperCase();
+          var t = document.createElement('div');
+          var q = String(rv.text).trim(); if (q.length > 120) q = q.slice(0, 117).replace(/\s+\S*$/, '') + '...';
+          var qp = document.createElement('p'); qp.className = 'toast-q'; qp.textContent = '"' + q + '"';
+          var who = document.createElement('p'); who.className = 'toast-who';
+          who.textContent = rv.name + (rv.role ? ', ' + rv.role : '') + (rv.company ? ', ' + rv.company : '');
+          t.appendChild(qp); t.appendChild(who); body.appendChild(ini); body.appendChild(t);
+        } else {
+          var dot = document.createElement('span'); dot.className = 'toast-dot'; dot.setAttribute('aria-hidden', 'true');
+          var fp = document.createElement('p'); fp.className = 'toast-fact'; fp.textContent = it.fact;
+          body.appendChild(dot); body.appendChild(fp);
+        }
+      }
+      function next() {
+        if (stopped || shown >= MAX) return;
+        if (document.hidden) { timer = setTimeout(next, 4000); return; }
+        fill(items[i % items.length]); i++; shown++;
+        box.classList.add('on');
+        timer = setTimeout(function () {
+          box.classList.remove('on');
+          timer = setTimeout(next, 14000);
+        }, 6500);
+      }
+      x.addEventListener('click', function () { stopped = true; clearTimeout(timer); box.classList.remove('on'); });
+      timer = setTimeout(next, 9000);
+    });
+  }
+
   /* ---------- sticky header and mobile bar after the hero ---------- */
   function setupSticky() {
     var hero = $('#hero'), bar = $('#sticky'), mbar = $('#mbar');
@@ -780,6 +836,7 @@
     setupPricing();
     setupConfig();
     setupReviews();
+    setupToasts();
     setupSticky();
     setupFaq();
     setupFade();
