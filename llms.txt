@@ -35,6 +35,7 @@ Tagline: Growth is luck. Luck is engineered.
 - [Pricing](https://retency.in/pricing): AI ad creative pricing. Per-video ₹5,000 to ₹15,000; creative-only and creative-plus-performance retainer tracks.
 - [Case Studies](https://retency.in/work): SuperMoney, SHEIN, Flipkart, XTEP, Shivora Ghee, Parv Essentials, Enorex, and Manak Petroleum.
 - [Ashwathama](https://retency.in/ashwathama): Retency's second original anime series, based on Ashwatthama, the son of Drona in the Mahabharata. Releasing January 2027; platform to be announced.
+- [Retency Academy](https://retency.in/academy): Retency's course on Skool that teaches the studio's AI ad workflow, from the first prompt to getting paid by brands. Starter $9/month (modules 00 to 08, a PDF guide per module, 3 prompt vaults, Claude director prompts, weekly live call); Pro $49/month adds niche and offer, outreach, proposals and contracts, delivery and getting paid. Founding price ends 15 January.
 - [Swarajya](https://retency.in/swarajya): India's first AI anime, a Retency original based on the life of Chhatrapati Shivaji Maharaj.
 - [Contact](https://retency.in/#contact): Project inquiries, reply within 24 hours. Email team@retency.in, WhatsApp +91 98804 53875.
 
@@ -44,6 +45,9 @@ Tagline: Growth is luck. Luck is engineered.
 
 ## Blog
 
+- [How to Make AI Video Ads in 2026: The Full Workflow, Step by Step](https://retency.in/blog/how-to-make-ai-video-ads): How to make AI video ads that don't look like AI: brief and script first, one locked character and product look, stills, image-to-video, edit with voice and sound, deliver in 9:16, 1:1 and 16:9, then test hooks. The workflow Retency uses for brand ads.
+- [How to Keep the Same AI Character in Every Shot (2026 Guide)](https://retency.in/blog/consistent-ai-character): Why AI faces drift between shots and the method that fixes it: a character reference sheet, a fixed descriptor block, reference images every time, stills first, then image-to-video, and checking every shot against the sheet.
+- [How to Get Paid for AI Video Ads: Finding, Pitching and Pricing Your First Brand Client](https://retency.in/blog/get-paid-for-ai-ads): For freelancers and creators: pick a niche, build three spec ads, pitch the brand's problem, write a one-page proposal, price per ad or retainer (Retency's public range is 5,000 to 15,000 INR per video), take an advance, and handle AI ad labelling in India.
 - [ChatGPT Ads in India: How They Work](https://retency.in/blog/chatgpt-ads-india): ChatGPT ads went live in India in late August 2026 for logged-in adults on the Free and Go plans. Covers the 725 INR minimum daily budget, CPM and CPC billing, contextual targeting, ad formats and specs, and what brands should test.
 - [Indian Mythology Anime in 2026](https://retency.in/blog/indian-mythology-anime-2026): Every Indian mythology anime and animated series of 2025 and 2026 (Kurukshetra, Mahabharat: Ek Dharmayudh, Karna the Guardian, The Legend of Karna), which use AI, and Retency's upcoming Ashwathama.
 - [Google AI Mode Ads in India: What Brands Should Change Now](https://retency.in/blog/google-ai-mode-ads-india): Google announced on 28 October 2026 that ads in AI Mode are scaling to India. Existing Search, Shopping and Performance Max campaigns are automatically eligible and cannot opt out separately. Covers formats, the AI explainer advertisers cannot edit, and what to fix in feeds, creative and pages.

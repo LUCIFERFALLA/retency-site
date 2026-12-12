@@ -63,7 +63,7 @@
 
   <url>
     <loc>https://retency.in/blog</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
@@ -154,6 +154,27 @@
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://retency.in/blog/how-to-make-ai-video-ads</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://retency.in/blog/consistent-ai-character</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://retency.in/blog/get-paid-for-ai-ads</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
 </urlset>
