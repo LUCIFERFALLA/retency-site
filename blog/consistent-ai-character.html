@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07070a" />
+  <title>How to Keep the Same AI Character in Every Shot (2026 Guide) | Retency</title>
+  <meta name="description" content="Why AI faces drift between shots, and how an ad studio locks one face, outfit and product: reference sheets, fixed prompts, stills first, then video." />
+  <meta name="keywords" content="consistent AI character, AI character consistency, same face in AI videos, consistent character AI video, character reference sheet AI, image to video consistency, AI ad production, consistent product AI ads" />
+  <meta name="author" content="Parth Agarwal" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://retency.in/blog/consistent-ai-character" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:title" content="How to Keep the Same AI Character in Every Shot" />
+  <meta property="og:description" content="Why faces drift between AI shots, and the studio method that locks one face, one outfit and one product across a whole ad." />
+  <meta property="og:image" content="https://res.cloudinary.com/uebesiag/video/upload/so_3,w_1200,h_630,c_fill,e_brightness:-35/l_text:Arial_72_bold:Retency,co_rgb:FAF5EB,g_south_west,x_64,y_112/l_text:Arial_34:AI%20Creative%20%26%20Animation%20Studio,co_rgb:E6B66A,g_south_west,x_68,y_64/v1783360946/second_draft_1_olzldl.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:url" content="https://retency.in/blog/consistent-ai-character" />
+  <meta property="og:site_name" content="Retency" />
+  <meta property="article:published_time" content="2026-12-12" />
+  <meta property="article:author" content="Retency Media" />
+  <meta property="article:section" content="Craft" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Keep the Same AI Character in Every Shot" />
+  <meta name="twitter:description" content="Reference sheets, fixed prompts, stills first, then video. How to stop AI faces drifting." />
+  <meta name="twitter:image" content="https://res.cloudinary.com/uebesiag/video/upload/so_3,w_1200,h_630,c_fill,e_brightness:-35/l_text:Arial_72_bold:Retency,co_rgb:FAF5EB,g_south_west,x_64,y_112/l_text:Arial_34:AI%20Creative%20%26%20Animation%20Studio,co_rgb:E6B66A,g_south_west,x_68,y_64/v1783360946/second_draft_1_olzldl.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Keep the Same AI Character in Every Shot (2026 Guide)",
+    "description": "Why faces drift between AI-generated shots, and the practical method an ad studio uses to lock one face, one outfit and one product look across a whole ad: reference sheets, fixed descriptors, reference images, stills first, then image-to-video, and shot-by-shot checks.",
+    "image": "https://res.cloudinary.com/uebesiag/video/upload/so_3,w_1200,h_630,c_fill,e_brightness:-35/l_text:Arial_72_bold:Retency,co_rgb:FAF5EB,g_south_west,x_64,y_112/l_text:Arial_34:AI%20Creative%20%26%20Animation%20Studio,co_rgb:E6B66A,g_south_west,x_68,y_64/v1783360946/second_draft_1_olzldl.jpg",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "inLanguage": "en-IN",
+    "author": { "@type": "Person", "@id": "https://retency.in/#parth-agarwal", "name": "Parth Agarwal", "jobTitle": "Founder" },
+    "publisher": {
+      "@id": "https://retency.in/#organization",
+      "@type": "Organization",
+      "name": "Retency Media",
+      "logo": { "@type": "ImageObject", "url": "https://retency.in/assets/chakra-logo.svg" }
+    },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://retency.in/blog/consistent-ai-character" },
+    "about": [
+      { "@type": "Thing", "name": "Generative artificial intelligence", "sameAs": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence" },
+      { "@type": "Thing", "name": "Character consistency" },
+      { "@type": "Thing", "name": "AI video advertising" }
+    ],
+    "citation": [
+      "https://developers.googleblog.com/en/introducing-gemini-25-flash-image/",
+      "https://runway.com/research/introducing-runway-gen-4"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://retency.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://retency.in/blog" },
+      { "@type": "ListItem", "position": 3, "name": "How to Keep the Same AI Character in Every Shot", "item": "https://retency.in/blog/consistent-ai-character" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does my AI character look different in every shot?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Image and video models do not remember a person. Each generation picks one plausible face that fits your words, so unless you give the model the same reference images and the same description every time, it picks a slightly different face. Big changes in camera angle, lighting and motion make the drift worse." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I keep the same face in AI videos?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Build a character reference sheet first, write one fixed description and paste it into every prompt, feed the reference images into every generation, make an approved still for each shot, then animate those stills with image-to-video. Check every shot against the front view before it goes into the edit." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a character reference sheet?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A set of approved images of one character on a plain background: a front view, a three-quarter view, a profile and a full-body shot, plus any expressions the script needs. It is the single source of truth that every generated shot is compared against." }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I generate images first or go straight to video?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Images first. A still is quick to check and quick to redo, so you can approve the face, outfit, product and light before you animate. Starting the video from an approved still means the video model does not have to invent the face." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I keep a product label or logo consistent in AI ads?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use real product photos as reference images, keep the product still or moving slowly, and do not rely on the model to write label text. Place the real label, logo or packshot in post and match its light and colour to the scene." }
+      },
+      {
+        "@type": "Question",
+        "name": "Which AI tool is best for consistent characters?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The method matters more than the tool, and tools change every few months. Several current models are built around reference images, including Google's Gemini 2.5 Flash Image and Runway Gen-4. Test any tool on one short clip of your own character before you commit a whole ad to it." }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://res.cloudinary.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300..800&display=swap" />
+  <link rel="stylesheet" href="/css/styles.css?v=20260926a" />
+  <link rel="stylesheet" href="/css/studio.css?v=20260926a" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <style>
+    .shot-row { margin: 36px 0; }
+    .shot-row-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .shot-row-grid img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+    .shot-row figcaption { margin-top: 12px; font-family: var(--f-mono); font-size: 12px; color: var(--text-mute); text-align: center; }
+    @media (max-width: 560px) { .shot-row-grid { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body class="studio">
+<div class="bg-ambient"></div>
+<div class="bg-grain"></div>
+
+<div class="nav-wrap">
+  <nav class="nav">
+    <a href="/" class="brand"><span class="brand-mark"></span><span class="brand-name">Retency</span></a>
+        <div class="nav-links">
+      <a href="/work">Work</a>
+      <a href="/services">Services</a>
+      <a href="/swarajya">Swarajya</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/blog">Blog</a>
+    </div>
+    <a href="/#contact" class="nav-cta"><span>Start a project</span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span></button>
+  </nav>
+</div>
+<div class="mobile-menu">
+  <a href="/">Home</a>
+  <a href="/services"><em>Services</em></a>
+  <a href="/work">Case Studies</a>
+      <a href="/pricing">Pricing</a>
+  <a href="/swarajya"><em>Swarajya</em></a>
+  <a href="/blog"><em>Blog</em></a>
+  <a href="/#contact">Contact</a>
+</div>
+
+<main id="content">
+<article>
+  <header class="article-header">
+    <div class="wrap">
+      <div class="article-breadcrumb reveal">
+        <a href="/">Home</a> · <a href="/blog">Blog</a> · <span>Craft</span>
+      </div>
+      <span class="article-tag reveal">Craft</span>
+      <h1 class="article-title reveal">How to keep the same <em>AI character</em> in every shot</h1>
+      <p class="article-lede reveal">Short answer: AI models do not remember faces, so every new shot is a fresh guess unless you pin the character down. The fix is a production method, not a magic prompt. Build a reference sheet, write one fixed description, generate approved stills from reference images, animate those stills, and check every shot against the sheet before it reaches the edit.</p>
+      <div class="article-meta reveal">
+        <span>Parth Agarwal</span><span class="dot"></span><span>12 Dec 2026</span><span class="dot"></span><span>8 min read</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="article-body">
+    <div class="wrap"><div class="article-wrap">
+
+      <p>One good AI shot of a person is an image. Eight shots of the same person for a 30-second ad is a production problem. Her jaw softens in shot three, the raincoat turns orange in shot five, and by the end card she looks like her cousin. It is one of the fastest ways an AI ad gets sent back, and it is fixable.</p>
+
+      <p>The four frames below show one character we made: a woman in a yellow raincoat, in the rain at night. Different framing, same person. Here is the method behind them, the same one we use on client ads and our anime series and teach in <a href="/academy">Retency Academy</a>.</p>
+
+      <figure class="shot-row">
+        <div class="shot-row-grid">
+          <img src="/academy/img/same-1.webp" width="720" height="901" loading="lazy" alt="AI-generated woman in a yellow raincoat standing in the rain at night, shot one of four" />
+          <img src="/academy/img/same-2.webp" width="720" height="901" loading="lazy" alt="The same AI-generated woman in the yellow raincoat in a different rainy night shot, shot two of four" />
+          <img src="/academy/img/same-3.webp" width="720" height="901" loading="lazy" alt="The same AI character in the yellow raincoat framed differently in the rain at night, shot three of four" />
+          <img src="/academy/img/same-4.webp" width="720" height="901" loading="lazy" alt="The same AI character in the yellow raincoat in a fourth rainy night shot, with face and outfit unchanged" />
+        </div>
+        <figcaption>One AI character, four shots. Made by Retency.</figcaption>
+      </figure>
+
+      <h2>Why does an AI character's face change between shots?</h2>
+
+      <p>Image and video models do not store a person. They store patterns. When you type "a woman in her late twenties with a sharp jaw", the model picks one plausible woman out of the huge number that fit, and the next generation picks another. Nothing links shot two to shot one unless you give the model something to hold on to.</p>
+
+      <p>Drift gets worse when the prompt changes a lot between shots, when the camera angle changes (a profile has to be invented from a front view), and when the video model has to move the face. Lighting matters too: a face lit from the side at night can read as a different person from the same face lit flat in daylight.</p>
+
+      <h2>Why do brands reject ads where the face changes?</h2>
+
+      <p>Viewers rarely spot a slightly different nose. They feel that something is off, and that feeling lands on the brand. A face that shifts mid-ad reads as cheap or fake.</p>
+
+      <p>There is a practical reason as well. A brand manager signing off a campaign is approving a person, a product and a look, often for a character meant to come back in the next ad and the thumbnail. If any of those changes between shots, the approval does not hold and the ad goes back. If your character is a realistic AI person, also read our note on <a href="/blog/ai-ad-labelling-rules-india">AI ad labelling rules in India</a>.</p>
+
+      <h2>What goes on a character reference sheet?</h2>
+
+      <p>The reference sheet is the single source of truth for the character. We make it before any ad shot is generated, and nobody generates a frame for the ad until it is approved.</p>
+      <ul>
+        <li><strong>Front view:</strong> neutral expression, even light, shoulders up. Every other shot is checked against this one.</li>
+        <li><strong>Three-quarter view:</strong> the angle most ad shots actually use.</li>
+        <li><strong>Profile:</strong> the angle models tend to invent worst, so lock it early.</li>
+        <li><strong>Full body:</strong> wardrobe, proportions, shoes, and how the outfit sits.</li>
+      </ul>
+
+      <p>Add expressions if the script needs them. Keep the background plain, so the model learns the person and not the room.</p>
+
+      <h2>How do you keep the same face in AI videos?</h2>
+
+      <p>This is the order we work in. New to the whole process? Start with <a href="/blog/how-to-make-ai-video-ads">how to make AI video ads</a>.</p>
+      <ol>
+        <li><strong>Build the reference sheet.</strong> Pick one face from many candidates, then make the other views using it as the reference input. Reject any view where the face shifts.</li>
+        <li><strong>Write a fixed descriptor block.</strong> One short paragraph: age range, face shape, eyes, hair, marks such as a mole, and each wardrobe item with its colour. Paste it word for word into every prompt. Change only the action, setting and camera.</li>
+        <li><strong>Feed reference images every time.</strong> Give the tool the sheet view closest to the shot you want: front for front, profile for profile. Do not rely on the text alone.</li>
+        <li><strong>Generate stills first.</strong> Make the key frame of every shot as an image and approve it against the sheet. Stills are quick to check and cheap to redo. Video is neither.</li>
+        <li><strong>Animate the approved stills.</strong> Use image-to-video, so the video model starts from a face you already approved instead of inventing one. Keep motion simple. A small head turn holds better than a full spin.</li>
+        <li><strong>Keep light and lens consistent.</strong> Decide the light (direction, colour, time of day) and the lens language (a wide look for establishing shots, a longer lens look for close-ups) once. Write both into the descriptor and do not improvise per shot.</li>
+        <li><strong>Check every shot against the reference.</strong> Put each frame next to the front view at the same size. Check eyes, nose, jaw and hairline, then wardrobe and product. If you hesitate, regenerate.</li>
+        <li><strong>Fix what is left in the edit.</strong> Trim, recut and grade before you throw a shot away. More on that below.</li>
+      </ol>
+
+      <h2>What should you lock before you generate?</h2>
+
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <caption>Consistency checklist: decide each of these once, write it down, and check every shot against it.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Element</th>
+              <th scope="col">What to lock</th>
+              <th scope="col">How to check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Face</th>
+              <td>Face shape, eye shape and colour, nose, lips, marks such as a mole or scar</td>
+              <td>Side by side with the front view, at the same size</td>
+            </tr>
+            <tr>
+              <th scope="row">Hair</th>
+              <td>Colour, length, parting, how it falls, wet or dry</td>
+              <td>Hairline and parting match in every shot</td>
+            </tr>
+            <tr>
+              <th scope="row">Wardrobe</th>
+              <td>Each garment, its colour and fit, logos, accessories</td>
+              <td>Count buttons, pockets and accessories</td>
+            </tr>
+            <tr>
+              <th scope="row">Product</th>
+              <td>Shape, cap or lid, label layout, logo, colour</td>
+              <td>Compare with a real product photo, not memory</td>
+            </tr>
+            <tr>
+              <th scope="row">Light</th>
+              <td>Direction, colour temperature, softness, time of day</td>
+              <td>Shadows fall the same way across the scene</td>
+            </tr>
+            <tr>
+              <th scope="row">Lens</th>
+              <td>Focal length look, depth of field, camera height</td>
+              <td>Face proportions do not stretch between cuts</td>
+            </tr>
+            <tr>
+              <th scope="row">Colour</th>
+              <td>Grade, palette, skin tone</td>
+              <td>Skin tone matches after the final grade</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>How do you keep a product, logo or label consistent?</h2>
+
+      <p>Products drift the same way faces do, and brands notice faster. A wrong lid, a label with invented letters, a logo that melts as the bottle turns: all get rejected.</p>
+      <ul>
+        <li><strong>Use real product photos as references.</strong> Shoot or collect clean photos from several angles and use them exactly like the character sheet.</li>
+        <li><strong>Do not ask the model to write the label.</strong> AI text on packaging is unreliable. Keep the label area simple in generation and place the real label or logo in post, tracked to the product.</li>
+        <li><strong>Keep the product still or slow.</strong> Fast rotation is where shapes warp.</li>
+        <li><strong>Composite the hero shot.</strong> For the packshot, place the real product image over the generated scene, then match its light and grade.</li>
+      </ul>
+
+      <h2>How do you fix character drift in the edit?</h2>
+
+      <p>Some shots will still come back slightly off. Try the edit before you regenerate.</p>
+      <ul>
+        <li><strong>Cut earlier.</strong> Drift often creeps in late in a clip, so trim to the frames that match.</li>
+                <li><strong>Restart from a good frame.</strong> Use a matching frame as the start frame for a new generation.</li>
+        <li><strong>Grade everything to one look.</strong> Colour differences make faces feel different even when they are not.</li>
+        <li><strong>Drop the shot.</strong> One wrong shot does more damage than one shot fewer.</li>
+      </ul>
+
+      <h2>Which AI tools help keep characters consistent?</h2>
+
+      <p>The method matters more than the tool, and tools change every few months, but the big models now build around reference images. Google says its Gemini 2.5 Flash Image model, widely known as Nano Banana, can place the same character into different environments and merge multiple input images. Runway describes Gen-4 as generating consistent characters, locations and objects across scenes from reference images you provide. Test any tool on one short clip of your own character first.</p>
+
+      <h2>Why does consistency matter even more in a series?</h2>
+
+      <p>An ad has a handful of shots. A series has to hold the same faces across episodes made weeks apart. That is the problem we work on every day in <a href="/swarajya">Swarajya</a>, India's first AI anime, our original series on the life of Chhatrapati Shivaji Maharaj. We wrote about it in <a href="/blog/ai-anime-india-swarajya">building Swarajya</a>.</p>
+
+      <p>The same reference sheets, fixed descriptors and shot checks carry straight into our <a href="/ai-ad-creative">AI ad creative</a> work for brands. You can see that brand work, for clients such as SuperMoney, SHEIN and Flipkart, in our <a href="/work">case studies</a>.</p>
+
+      <div class="key-takeaway">
+        <strong>Takeaway:</strong> Consistency is decided before you generate, not after. Lock the face, outfit, product, light and lens on paper, make stills first, animate only what you approved, and check every shot against one reference.
+      </div>
+
+      <h2>Where can you learn the full method?</h2>
+
+      <p>Character consistency is module 03 of <a href="/academy">Retency Academy</a>, our course on making AI ads brands actually buy. To turn the skill into client work, read <a href="/blog/get-paid-for-ai-ads">how to get paid for AI ads</a>.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>Why does my AI character look different in every shot?</h3>
+      <p>Image and video models do not remember a person. Each generation picks one plausible face that fits your words, so unless you give the model the same reference images and the same description every time, it picks a slightly different face. Big changes in camera angle, lighting and motion make the drift worse.</p>
+
+      <h3>How do I keep the same face in AI videos?</h3>
+      <p>Build a character reference sheet first, write one fixed description and paste it into every prompt, feed the reference images into every generation, make an approved still for each shot, then animate those stills with image-to-video. Check every shot against the front view before it goes into the edit.</p>
+
+      <h3>What is a character reference sheet?</h3>
+      <p>A set of approved images of one character on a plain background: a front view, a three-quarter view, a profile and a full-body shot, plus any expressions the script needs. It is the single source of truth that every generated shot is compared against.</p>
+
+      <h3>Should I generate images first or go straight to video?</h3>
+      <p>Images first. A still is quick to check and quick to redo, so you can approve the face, outfit, product and light before you animate. Starting the video from an approved still means the video model does not have to invent the face.</p>
+
+      <h3>How do I keep a product label or logo consistent in AI ads?</h3>
+      <p>Use real product photos as reference images, keep the product still or moving slowly, and do not rely on the model to write label text. Place the real label, logo or packshot in post and match its light and colour to the scene.</p>
+
+      <h3>Which AI tool is best for consistent characters?</h3>
+      <p>The method matters more than the tool, and tools change every few months. Several current models are built around reference images, including Google's Gemini 2.5 Flash Image and Runway Gen-4. Test any tool on one short clip of your own character before you commit a whole ad to it.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://developers.googleblog.com/en/introducing-gemini-25-flash-image/" target="_blank" rel="noopener">Google Developers Blog: introducing Gemini 2.5 Flash Image (26 Aug 2025)</a></li>
+        <li><a href="https://runway.com/research/introducing-runway-gen-4" target="_blank" rel="noopener">Runway: introducing Runway Gen-4</a></li>
+      </ul>
+
+    </div></div>
+  </div>
+
+  <div class="wrap">
+    <div class="article-cta">
+      <h3>Learn to make characters that <em>stay the same</em></h3>
+      <p>Module 03 of Retency Academy is Characters and products that stay consistent. The course is $9 a month on Skool: 9 modules, a PDF guide for each, 3 prompt vaults, Claude director prompts and a weekly live call. Pro is $49 a month, with 50 founding seats. The founding price ends 15 January.</p>
+      <div class="article-cta-row">
+        <a href="/academy" class="btn btn-primary">See Retency Academy
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="/#contact" class="btn btn-ghost">Brands: start a project</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" style="padding-top:56px">
+    <div class="wrap article-related">
+      <h2>Keep reading</h2>
+      <div class="blog-grid">
+        <a href="/blog/ai-anime-india-swarajya" class="blog-card">
+          <span class="blog-card-tag">Original IP</span>
+          <h3 class="blog-card-title">AI anime in India: how we're building <em>Swarajya</em></h3>
+          <p class="blog-card-excerpt">Character consistency, frame-by-frame direction, and an episodic pipeline.</p>
+          <div class="blog-card-meta"><span>6 min read</span><span class="read-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a href="/blog/ai-animation-studio-vs-traditional" class="blog-card">
+          <span class="blog-card-tag">Animation</span>
+          <h3 class="blog-card-title">AI animation studio vs a <em>traditional studio</em></h3>
+          <p class="blog-card-excerpt">Cost, timelines, and the character-consistency problem that separates a studio from prompt output.</p>
+          <div class="blog-card-meta"><span>9 min read</span><span class="read-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a href="/blog/ai-ad-labelling-rules-india" class="blog-card">
+          <span class="blog-card-tag">Compliance</span>
+          <h3 class="blog-card-title">AI ad <em>labelling rules</em> in India</h3>
+          <p class="blog-card-excerpt">When an AI ad needs a label, when it does not, and what is banned anyway.</p>
+          <div class="blog-card-meta"><span>8 min read</span><span class="read-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+</article>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand"><span class="brand-mark"></span><span class="brand-name">Retency</span></div>
+        <p>Growth is luck. Luck is engineered.</p>
+        <p class="footer-nap" style="margin-top:10px;font-size:12px;color:var(--text-mute);line-height:1.6">Kanakapura Main Road, Uttarahalli Hobli<br/>Bengaluru Urban, Karnataka, India<br/><a href="https://wa.me/919880453875" style="color:var(--text-dim)">WhatsApp: +91 98804 53875</a><br/><span style="opacity:.85">GSTIN: 29HWFPP3863N1ZJ</span></p>
+      </div>
+      <div class="footer-col"><div class="footer-col-label">Studio</div><ul><li><a href="/">Home</a></li><li><a href="/services">Services</a></li><li><a href="/work">Case Studies</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/swarajya">Swarajya</a></li><li><a href="/blog">Blog</a></li><li><a href="/academy">Academy</a></li></ul></div>
+      <div class="footer-col"><div class="footer-col-label">Services</div><ul><li><a href="/ai-ad-creative">AI Ad Creatives</a></li><li><a href="/pr-earned-media">PR &amp; Earned Media</a></li><li><a href="/ai-film-animation">AI Film &amp; Animation</a></li><li><a href="/growth-retainer">Growth Retainer</a></li><li><a href="/ai-ads-in-india">AI Ads in India</a></li></ul></div>
+      <div class="footer-col"><div class="footer-col-label">Reach us</div><ul><li><a href="mailto:team@retency.in">team@retency.in</a></li><li><a href="/#contact">Start a project</a></li></ul></div>
+      <div class="footer-col"><div class="footer-col-label">Follow</div><ul><li><a href="https://www.instagram.com/retency_media/" target="_blank" rel="me noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/retency-media/" target="_blank" rel="me noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="footer-mega">retency</div>
+    <div class="footer-bottom"><span>© 2026 Retency Media · All rights reserved</span><span style="text-transform:none;letter-spacing:0"><a href="/privacy" style="color:var(--text-dim)">Privacy</a> &middot; <a href="/terms" style="color:var(--text-dim)">Terms</a></span></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919880453875?text=Hi%2C%20would%20like%20to%20know%20more%20about%20your%20services" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Chat with Retency on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.0.45/dist/lenis.min.js"></script>
+<script src="/js/main.js?v=20260727e"></script>
+<script src="/js/studio.js?v=20260727e"></script>
+<script src="/js/motion.js?v=20260727e"></script>
+</body>
+</html>
