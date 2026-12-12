@@ -791,3 +791,4 @@ html.sx .spot-end:not([hidden]) > *:nth-child(n+4) { animation-delay: .24s; }
 /* phone legibility: nothing under 10.5px */
 .topbar-tag { font-size: 10.5px; letter-spacing: .24em; }
 .plan-tag { font-size: 11px; }
+.seats[hidden] { display: none; }

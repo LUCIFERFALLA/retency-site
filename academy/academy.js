@@ -8,7 +8,7 @@
      only: no upload widget, no API key on the page.
      ========================================================== */
   var MEDIA_URL = '/academy/academy.media.json';
-  var SKOOL = 'https://www.skool.com/retency/about';
+  var SKOOL = 'https://www.skool.com/retency/plans';
   var DEADLINE = Date.parse('2027-01-15T23:59:00+05:30');
   var CONFIG_URL = '/academy/academy.config.json';
   var REVIEWS_URL = '/academy/data/reviews.json';
@@ -295,7 +295,9 @@
       if (!c) return;
       var total = Number(c.proSeatsTotal) || 50;
       var taken = Math.max(0, Math.min(total, Number(c.proSeatsTaken) || 0));
-      var txt = $('[data-seats-txt]'), bar = $('[data-seats-bar]');
+      var box = $('[data-seats]'), txt = $('[data-seats-txt]'), bar = $('[data-seats-bar]');
+      // the bar only shows once 5 or more seats are taken; the "50 founding seats" tag stays either way
+      if (box) box.hidden = taken < 5;
       if (txt) txt.textContent = taken + ' of ' + total + ' founding seats taken';
       if (bar) bar.style.width = (taken / total * 100) + '%';
 
