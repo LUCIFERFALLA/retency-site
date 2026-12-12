@@ -1,0 +1,19 @@
+[
+  {
+    "name": "SAMPLE ENTRY: replace with a real reviewer",
+    "role": "SAMPLE role, for example Brand manager",
+    "company": "SAMPLE company (optional)",
+    "photo": "",
+    "text": "SAMPLE review text. Replace this with the reviewer's own words, then set permission to true. Entries with permission false never appear on the page.",
+    "video": "",
+    "permission": false
+  },
+  {
+    "name": "SAMPLE ENTRY: video review",
+    "role": "SAMPLE role",
+    "photo": "/academy/media/reviews/sample-photo.jpg",
+    "text": "SAMPLE text for a video review. Put the clip in /academy/media/reviews/ and its path in the video field.",
+    "video": "/academy/media/reviews/sample-review.mp4",
+    "permission": false
+  }
+]

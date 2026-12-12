@@ -1,0 +1,67 @@
+{
+  "proSeatsTaken": 0,
+  "proSeatsTotal": 50,
+  "clients": [
+    {
+      "name": "SuperMoney",
+      "logo": "https://res.cloudinary.com/uebesiag/image/upload/h_112,q_auto,f_auto/v1783365774/White_logo_1_1_1_jsbdnc.png",
+      "width": 292,
+      "height": 112,
+      "note": "Flipkart's fintech brand"
+    },
+    {
+      "name": "Flipkart",
+      "logo": "https://res.cloudinary.com/daklv12br/image/upload/e_trim/h_112,q_auto,f_auto/v1784585170/489e05d7-a2e0-4e4d-9164-10a6321e14fe_removalai_preview_iz5j0s.png",
+      "width": 115,
+      "height": 112
+    },
+    {
+      "name": "SHEIN",
+      "logo": "https://res.cloudinary.com/daklv12br/image/upload/e_trim/h_112,q_auto,f_auto/v1784584400/shein-logo-shein-logo-for-fashion-brand-baSRMALK_khexf0.jpg",
+      "width": 372,
+      "height": 112
+    },
+    {
+      "name": "XTEP",
+      "logo": "https://res.cloudinary.com/uebesiag/image/upload/e_trim/h_112,q_auto,f_auto/v1783365833/WhatsApp_Image_2026-05-09_at_2.50.16_PM_wwk6yn.png",
+      "width": 399,
+      "height": 112
+    },
+    {
+      "name": "Beardo",
+      "logo": "/assets/clients/beardo.png",
+      "width": 404,
+      "height": 160
+    },
+    {
+      "name": "Solar Time",
+      "logo": "/assets/clients/solar-time.png",
+      "width": 480,
+      "height": 96
+    },
+    {
+      "name": "Shivora",
+      "logo": "https://res.cloudinary.com/uebesiag/image/upload/e_trim/h_112,q_auto,f_auto/v1783365802/background-removed-background-removed_noskhu.png",
+      "width": 116,
+      "height": 112
+    },
+    {
+      "name": "Parv Essentials",
+      "logo": "https://res.cloudinary.com/uebesiag/image/upload/e_trim/h_112,q_auto,f_auto/v1783365927/logo_1_szysi0.png",
+      "width": 250,
+      "height": 112
+    },
+    {
+      "name": "Enorex",
+      "logo": "https://res.cloudinary.com/daklv12br/image/upload/e_trim/h_112,q_auto,f_auto/v1784584422/Enorex-logo_xi4gwi.png",
+      "width": 266,
+      "height": 112
+    },
+    {
+      "name": "Manak Petroleum",
+      "logo": "https://res.cloudinary.com/daklv12br/image/upload/e_trim/h_112,q_auto,f_auto/v1784585170/b0a9ff15-761c-4646-a059-1a313b19f9d9_removalai_preview_hlsnoh.png",
+      "width": 122,
+      "height": 112
+    }
+  ]
+}

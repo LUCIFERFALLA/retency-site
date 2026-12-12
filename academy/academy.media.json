@@ -1,0 +1,24 @@
+{
+  "cloudName": "daklv12br",
+  "hero": "retency-ad-she-doesnt-exist_r3azyh",
+  "grid": [
+    {"id": "retency-work-beardo_yshhmi", "label": "Beardo perfume ad"},
+    {"id": "retency-work-courtroom_oj676d", "label": "Courtroom drama ad"},
+    {"id": "retency-work-doctor_qwcsv3", "label": "Doctor explainer ad"},
+    {"id": "retency-work-mafia_x7mybc", "label": "Mafia story ad"},
+    {"id": "retency-work-sober-mojito_g7wprn", "label": "Mocktail product ad"},
+    {"id": "retency-work-thesis_hkw2oi", "label": "Student story ad"}
+  ],
+  "sameTools": "retency-ad-same-tools_dmyyki",
+  "whoItsFor": "retency-ad-dont-join_g5o8zl",
+  "moreAds": [
+    "retency-ad-which-one-is-ai_gzsbir",
+    "retency-ad-none-of-them-are-real_mxvaje",
+    "retency-ad-breaking-playbook_cve0ie",
+    "retency-ad-the-easy-part_occ3q6"
+  ],
+  "before": null,
+  "after": null,
+  "founderPhoto": null,
+  "ogImage": "https://res.cloudinary.com/daklv12br/video/upload/so_6,f_jpg,w_1200,h_630,c_fill,g_auto/retency-ad-billboard_d0g6n1.jpg"
+}
