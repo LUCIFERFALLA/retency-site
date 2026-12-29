@@ -164,6 +164,8 @@
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      // native checks, with the browser's own messages
+      if (!form.checkValidity()) { form.reportValidity(); return; }
       const d = Object.fromEntries(new FormData(form));
 
       if (d.website) { return; } // honeypot
@@ -172,7 +174,20 @@
       sessionStorage.setItem('retency_last_submit', Date.now());
 
       errBox.style.display = 'none';
-      if (btn) { btn.disabled = true; btn.innerHTML = 'Sending…'; }
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+
+      // New "3 free ad ideas" form. It writes into the same Airtable columns as
+      // before (Name, Email, Brand, Budget, Service, Message) so nothing breaks.
+      const isNew = 'whatsapp' in d;
+      const message = isNew ? [
+        'Request: 3 free ad ideas',
+        'WhatsApp: ' + (d.whatsapp || ''),
+        'Product or website: ' + (d.link || ''),
+        'Best current ad: ' + (d.best_ad || 'not given'),
+        'Monthly ad spend: ' + (d.spend || '') + ' (' + (d.currency || '') + ')',
+        'Sells: ' + (d.sells || ''),
+        'Page: ' + location.pathname + location.search,
+      ].join('\n') : (d.message || '');
 
       try {
         const payload = {
@@ -180,10 +195,10 @@
             fields: {
               Name:    d.name    || '',
               Email:   d.email   || '',
-              Brand:   d.brand   || '',
-              Budget:  d.budget  || '',
-              Service: d.service || '',
-              Message: d.message || '',
+              Brand:   isNew ? (d.link || '') : (d.brand || ''),
+              Budget:  isNew ? (d.spend || '') : (d.budget || ''),
+              Service: isNew ? ('Free ad ideas: ' + (d.sells || '')) : (d.service || ''),
+              Message: message,
             }
           }],
           typecast: true
@@ -204,18 +219,26 @@
           throw new Error(`${res.status}: ${errBody}`);
         }
 
-        if (btn) {
-          btn.innerHTML = '✓ Sent — we’ll reply within 24 hours';
-          btn.style.background = 'var(--copper)';
-          btn.style.color = 'var(--bg)';
+        // Lead fires only here, after the record is saved, and only if a Meta Pixel is on the page
+        if (typeof window.fbq === 'function') {
+          window.fbq('track', 'Lead', { content_name: 'Free ad ideas' });
+        }
+
+        const thanks = form.querySelector('.form-thanks');
+        if (thanks) {
+          form.classList.add('is-sent');
+          thanks.focus({ preventScroll: true });
+        } else if (btn) {
+          btn.textContent = 'Got it. We will reply soon.';
         }
         form.querySelectorAll('input, textarea, select').forEach(f => f.disabled = true);
 
       } catch (err) {
         console.error('Submission failed:', err);
         errBox.innerHTML = `
-          <strong>We couldn't save your submission.</strong><br/>
-          Please email us directly at <a href="mailto:retencymedia@gmail.com" style="color:var(--copper);text-decoration:underline">retencymedia@gmail.com</a> — we'll respond within 24 hours.
+          <strong>We couldn't save your request.</strong><br/>
+          Please email <a href="mailto:team@retency.in" style="color:inherit;text-decoration:underline">team@retency.in</a>
+          or WhatsApp <a href="https://wa.me/919880453875" style="color:inherit;text-decoration:underline">+91 98804 53875</a>.
         `;
         errBox.style.display = 'block';
         if (btn) { btn.disabled = false; btn.innerHTML = originalHTML; }
