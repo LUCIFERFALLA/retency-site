@@ -26,7 +26,7 @@ Tagline: Growth is luck. Luck is engineered.
 
 ## Company
 
-- [Home](https://retency.in/): Overview, services, process, proof points, and FAQ.
+- [Home](https://retency.in/): Retency, an AI creative agency and AI marketing agency in Bengaluru, India. Main offer: 10 AI video ads in 10 working days, with the first 5 by day 5, for businesses running Meta ads. Proof: 120+ ads made for Flipkart's super.money, +62% ROAS for a big brand, 40+ brands, 500M+ views. FAQ and free ad ideas form.
 - [Services](https://retency.in/services): Overview of all four services.
 - [AI Ad Creative](https://retency.in/ai-ad-creative): Performance-grade AI video ads for Meta, Reels, and Shorts. ₹49,999 for 10 finished ads, 10 ads in 10 working days with the first 5 by day 5.
 - [AI Film & Animation](https://retency.in/ai-film-animation): Cinematic AI films, anime, and original brand worlds with character-consistent, episodic-ready workflows.

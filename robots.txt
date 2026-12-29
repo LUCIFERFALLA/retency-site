@@ -3,6 +3,8 @@
 
 User-agent: *
 Allow: /
+# form and region endpoints are not pages
+Disallow: /api/
 
 # ── Search crawlers ──
 User-agent: Googlebot

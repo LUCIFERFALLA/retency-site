@@ -1118,8 +1118,8 @@ body.studio .article-cta .btn-ghost:hover{ border-color:#f4f2ee; }
 .mg::after{
   content:""; position:absolute; inset:0; pointer-events:none;
   background:linear-gradient(180deg,
-    var(--paper) 0%, rgba(247,245,240,0) 18%,
-    rgba(247,245,240,0) 82%, var(--paper) 100%);
+    var(--paper) 0%, rgba(233,231,227,0) 18%,
+    rgba(233,231,227,0) 82%, var(--paper) 100%);
 }
 /* inside a dark band the feather has to match the band, not the page */
 .band .mg::after,
@@ -1301,8 +1301,8 @@ body.studio .section-num{ margin-bottom:clamp(16px,2.4vh,26px); }
     content:""; position:absolute; z-index:-1;
     left:-24px; right:-24px; top:-56px; bottom:-40px;
     background:linear-gradient(180deg,
-      rgba(247,245,240,0) 0%, rgba(247,245,240,.72) 22%,
-      rgba(247,245,240,.95) 46%, var(--paper) 70%);
+      rgba(233,231,227,0) 0%, rgba(233,231,227,.72) 22%,
+      rgba(233,231,227,.95) 46%, var(--paper) 70%);
     pointer-events:none;
   }
   /* the work is the product — keep the clips a real size on phone */
@@ -1473,8 +1473,8 @@ body.studio .whatsapp-fab{ bottom:clamp(20px,3vh,34px); }
     content:""; position:absolute; z-index:-1; pointer-events:none;
     left:-40px; right:38%; top:-56px; bottom:-48px;
     background:radial-gradient(115% 78% at 24% 56%,
-      var(--paper) 0%, rgba(247,245,240,.96) 44%,
-      rgba(247,245,240,.72) 72%, rgba(247,245,240,0) 100%);
+      var(--paper) 0%, rgba(233,231,227,.96) 44%,
+      rgba(233,231,227,.72) 72%, rgba(233,231,227,0) 100%);
   }
 }
 

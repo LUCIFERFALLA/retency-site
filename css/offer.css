@@ -359,3 +359,24 @@ body.studio .o-price{ line-height:.98; }
   .o-win-points li + li{ padding-left:12px; }
 }
 .o-close em{ white-space:nowrap; }
+/* the drag hint sits just under the joined reel instead of floating at the bottom */
+@media (min-width:769px){
+  .hx-rowhint{ bottom:auto; top:calc(50% + clamp(150px,13vw,215px) + 34px); }
+}
+
+/* ---------- alignment pass 3 ---------- */
+/* proof cards: number on top, text right under it, same height in every card */
+.o-proof{ justify-content:flex-start; gap:22px; }
+.o-proof.dark b{ text-transform:uppercase; }
+/* FAQ: heading column + list column on one left edge */
+.o-faq-grid{ display:grid; gap:36px; }
+@media (min-width:1000px){ .o-faq-grid{ grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr); gap:64px; align-items:start; } .o-faq-head{ position:sticky; top:120px; } }
+.o-faq .faq-list{ max-width:none; width:100%; margin:0; }
+.o-faq-head .o-lead{ font-size:17px; }
+.o-faq-head .o-lead a{ color:var(--o-ink); text-decoration:underline; text-underline-offset:3px; }
+body.studio .faq-q{ font-family:var(--f-body); font-weight:600; font-size:clamp(16px,1.25vw,18px); line-height:1.4; text-transform:none; letter-spacing:0; }
+body.studio .faq-a{ font-size:16px; line-height:1.65; }
+/* contact: calmer rings behind the copy */
+#contact .mg{ opacity:.35; }
+/* contact: email and WhatsApp rows share one rule between them, not two */
+#contact .contact-method + .contact-method{ margin-top:0; border-top:0; }
