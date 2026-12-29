@@ -19,10 +19,10 @@
   --text-mute: #5a554d;
 
   /* Brand — punchier accents */
-  --crimson: #e63846;
+  --crimson: #E3202E;
   --crimson-soft: #c2303c;
   --crimson-glow: rgba(230, 56, 70, 0.4);
-  --copper: #e63846;
+  --copper: #E3202E;
   --copper-soft: #c2303c;
   --copper-glow: rgba(230, 56, 70, 0.32);
   --warm-ember: #ff5a5a;
@@ -37,9 +37,9 @@
      NOTE Bebas Neue is caps-only and ships ONE weight (400). Never ask it
      for bold — it faux-bolds and smears. Weight contrast comes from size
      and colour instead; condensed caps also need POSITIVE tracking. */
-  --f-display: 'Bebas Neue', 'Haettenschweiler', Impact, sans-serif;
-  --f-body: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-  --f-mono: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --f-display: 'Anton', 'Bebas Neue', 'Haettenschweiler', Impact, sans-serif;
+  --f-body: 'Inter', 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --f-mono: 'Inter', 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
 
   /* Spacing scale — 4px base */
   --s-1: 4px;   --s-2: 8px;   --s-3: 12px;  --s-4: 16px;

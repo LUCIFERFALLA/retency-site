@@ -1,0 +1,304 @@
+/* ==========================================================
+   Offer layer: 10 ads in 10 working days.
+   Brand: dark #07070a, paper #E9E7E3, one accent red #E3202E,
+   Anton headings (uppercase, tight), Inter body.
+   Loaded after styles.css and studio.css.
+   ========================================================== */
+
+:root{
+  --o-red:#E3202E;
+  --o-dark:#07070a;
+  --o-paper:#E9E7E3;
+  --o-ink:#0c0c0e;
+}
+/* Anton has one weight: stop browsers faking bold or italic on it */
+html{ font-synthesis:none; }
+
+body.studio .o-sec{ position:relative; padding-block:clamp(72px,10vw,140px); overflow-x:clip; }
+body.studio .o-paper{ background:var(--o-paper); color:var(--o-ink); }
+body.studio .o-dark{
+  background:var(--o-dark); color:#f4f2ee;
+  --text:#f4f2ee; --text-soft:rgba(244,242,238,.88); --text-dim:rgba(244,242,238,.66);
+  --text-mute:rgba(244,242,238,.45); --line:rgba(244,242,238,.10); --line-2:rgba(244,242,238,.18);
+}
+
+/* eyebrow + headings */
+.o-eyebrow{
+  display:flex; align-items:center; gap:12px; margin:0 0 22px;
+  font:600 12px/1.2 var(--f-body); letter-spacing:.18em; text-transform:uppercase; color:inherit; opacity:.7;
+}
+.o-eyebrow::before{ content:""; width:28px; height:2px; background:var(--o-red); }
+body.studio .o-h{
+  margin:0; font-family:var(--f-display); font-weight:400; text-transform:uppercase;
+  font-size:clamp(46px,7.4vw,112px); line-height:.92; letter-spacing:-.01em; color:inherit;
+}
+body.studio .o-h em, body.studio .o-h .r{ font-style:normal; color:var(--o-red); }
+body.studio .o-h.sm{ font-size:clamp(38px,5.2vw,76px); }
+body.studio .o-lead{ margin:22px 0 0; max-width:54ch; font:400 clamp(17px,1.5vw,21px)/1.55 var(--f-body); color:inherit; opacity:.82; }
+body.studio .o-dark .o-lead{ color:#f4f2ee; }
+
+/* buttons */
+.o-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:0 26px;
+  border-radius:999px; font:600 15px/1 var(--f-body); letter-spacing:.01em; text-decoration:none;
+  background:var(--o-red); color:#fff; border:1px solid var(--o-red);
+  transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
+}
+.o-btn:hover{ transform:translateY(-2px); box-shadow:0 16px 40px -14px rgba(227,32,46,.7); }
+.o-btn svg{ width:14px; height:14px; }
+.o-btn.ghost{ background:transparent; color:inherit; border-color:currentColor; }
+.o-btn.ghost:hover{ box-shadow:none; border-color:var(--o-red); color:var(--o-red); }
+body.studio .btn-primary{ background:var(--o-red); border-color:var(--o-red); color:#fff; }
+body.studio .btn-primary:hover{ background:#c41623; border-color:#c41623; color:#fff; }
+
+/* ---------- hero copy additions ---------- */
+body.studio .hx-title{ font-weight:400; }
+.hx-stats .hx-stat b{ font-weight:400; }
+
+/* ---------- 3. proof ---------- */
+.o-proof-grid{ display:grid; gap:14px; margin-top:clamp(40px,5vw,64px); }
+@media (min-width:900px){ .o-proof-grid{ grid-template-columns:1fr 1fr 1.2fr; gap:18px; } }
+.o-proof{
+  display:flex; flex-direction:column; justify-content:space-between; gap:28px; min-height:260px;
+  padding:clamp(26px,3vw,40px); border-radius:4px; background:#fff; color:var(--o-ink); text-decoration:none;
+  border:1px solid rgba(12,12,14,.08); transition:transform .3s ease, box-shadow .3s ease;
+}
+a.o-proof:hover{ transform:translateY(-4px); box-shadow:0 24px 50px -28px rgba(0,0,0,.35); }
+.o-proof b{ display:block; font:400 clamp(64px,7vw,104px)/.88 var(--f-display); color:var(--o-red); letter-spacing:-.01em; }
+.o-proof p{ margin:0; font:500 clamp(17px,1.4vw,20px)/1.4 var(--f-body); color:var(--o-ink); }
+.o-proof small{ display:block; margin-top:14px; font:600 11px/1.3 var(--f-body); letter-spacing:.14em; text-transform:uppercase; color:#6f6b64; }
+.o-proof.dark{ background:var(--o-dark); border-color:transparent; }
+.o-proof.dark p{ color:#f4f2ee; font-size:clamp(19px,1.6vw,24px); }
+.o-proof.dark b{ font-size:clamp(46px,5vw,72px); color:#f4f2ee; }
+.o-proof.dark b em{ font-style:normal; color:var(--o-red); }
+.o-stats{ display:flex; flex-wrap:wrap; gap:12px 40px; margin-top:28px; }
+.o-stats div{ font:600 12px/1.3 var(--f-body); letter-spacing:.14em; text-transform:uppercase; color:#6f6b64; }
+.o-stats b{ display:block; font:400 clamp(40px,4vw,56px)/1 var(--f-display); letter-spacing:0; color:var(--o-ink); }
+
+/* ---------- 5. offer ---------- */
+.o-offer{ display:grid; gap:clamp(40px,5vw,72px); align-items:start; }
+@media (min-width:1000px){ .o-offer{ grid-template-columns:1.05fr .95fr; } }
+.o-cur{ display:inline-flex; padding:4px; border-radius:999px; border:1px solid rgba(244,242,238,.2); margin-bottom:28px; }
+.o-paper .o-cur{ border-color:rgba(12,12,14,.16); }
+.o-cur button{
+  min-height:40px; padding:0 18px; border:0; border-radius:999px; background:transparent; color:inherit; cursor:pointer;
+  font:600 13px/1 var(--f-body); letter-spacing:.06em; opacity:.6;
+}
+.o-cur button[aria-pressed="true"]{ background:var(--o-red); color:#fff; opacity:1; }
+.o-list{ list-style:none; margin:32px 0 0; padding:0; display:grid; gap:14px; }
+.o-list li{ position:relative; padding-left:34px; font:400 clamp(16px,1.3vw,19px)/1.45 var(--f-body); color:inherit; }
+.o-list li::before{
+  content:""; position:absolute; left:0; top:.18em; width:20px; height:20px; border-radius:50%; background:var(--o-red);
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 12.5l4 4 8-9'/></svg>");
+  background-size:12px; background-repeat:no-repeat; background-position:center;
+}
+.o-close{ margin:36px 0 0; font:400 clamp(30px,3.4vw,48px)/1 var(--f-display); text-transform:uppercase; color:inherit; }
+.o-close em{ font-style:normal; color:var(--o-red); }
+.o-offer .o-btn{ margin-top:32px; }
+.o-tiles{ display:grid; grid-template-columns:repeat(5,1fr); gap:8px; }
+.o-tile{ position:relative; aspect-ratio:9/16; border-radius:3px; overflow:hidden; background:#151518; }
+.o-tile img{ width:100%; height:100%; object-fit:cover; display:block; }
+.o-tile span{
+  position:absolute; left:8px; top:6px; font:400 clamp(16px,1.6vw,22px)/1 var(--f-display); color:#fff;
+  text-shadow:0 1px 8px rgba(0,0,0,.6);
+}
+.o-tiles-cap{ margin-top:14px; font:600 12px/1.4 var(--f-body); letter-spacing:.14em; text-transform:uppercase; color:rgba(244,242,238,.55); }
+@media (max-width:640px){ .o-tiles{ gap:5px; } .o-tile span{ left:5px; top:4px; } }
+
+/* currency visibility: INR is the default before JS decides */
+html:not([data-currency="usd"]) [data-cur="usd"],
+html[data-currency="usd"] [data-cur="inr"]{ display:none !important; }
+
+/* ---------- 6. promise ---------- */
+.o-promise{ display:grid; gap:14px; margin-top:clamp(40px,5vw,64px); }
+@media (min-width:900px){ .o-promise{ grid-template-columns:1fr 1fr; gap:18px; } }
+.o-pcard{ padding:clamp(28px,3.4vw,48px); border-radius:4px; background:#fff; border-top:4px solid var(--o-red); }
+.o-pcard h3{ margin:0; font:400 clamp(34px,3.6vw,54px)/.95 var(--f-display); text-transform:uppercase; color:var(--o-ink); }
+.o-pcard h3 em{ font-style:normal; color:var(--o-red); }
+.o-pcard p{ margin:18px 0 0; font:400 clamp(16px,1.3vw,19px)/1.55 var(--f-body); color:#3b3934; }
+.o-fine{ margin:22px 0 0; max-width:90ch; font:400 13px/1.6 var(--f-body); color:#5d5a54; }
+
+/* ---------- 7. how it works ---------- */
+.o-steps{ list-style:none; margin:clamp(40px,5vw,64px) 0 0; padding:0; display:grid; gap:0; counter-reset:s; }
+@media (min-width:1000px){ .o-steps{ grid-template-columns:repeat(5,1fr); } }
+.o-steps li{ counter-increment:s; padding:26px 22px 30px 0; border-top:1px solid rgba(244,242,238,.16); }
+@media (min-width:1000px){ .o-steps li{ padding-right:26px; } }
+.o-steps li::before{ content:"0" counter(s); display:block; margin-bottom:16px; font:400 clamp(44px,4vw,60px)/1 var(--f-display); color:var(--o-red); }
+.o-steps h3{ margin:0; font:600 clamp(17px,1.3vw,19px)/1.35 var(--f-body); color:#f4f2ee; text-transform:none; letter-spacing:0; }
+.o-steps p{ margin:8px 0 0; font:400 15px/1.55 var(--f-body); color:rgba(244,242,238,.62); }
+
+/* ---------- 8. limited offer ---------- */
+body.studio .o-red{ background:var(--o-red); color:#fff; padding-block:clamp(56px,7vw,96px); }
+.o-red .o-h{ color:#fff; }
+.o-red .o-h em{ color:var(--o-dark); }
+.o-red .o-eyebrow::before{ background:#fff; }
+.o-bonus{ list-style:none; margin:32px 0 0; padding:0; display:grid; gap:10px; }
+@media (min-width:900px){ .o-bonus{ grid-template-columns:repeat(3,1fr); gap:14px; } }
+.o-bonus li{ padding:22px 24px; border:1px solid rgba(255,255,255,.4); border-radius:4px; font:500 clamp(16px,1.3vw,19px)/1.4 var(--f-body); color:#fff; }
+.o-red .o-btn{ background:#fff; color:var(--o-red); border-color:#fff; margin-top:30px; }
+.o-limited[hidden]{ display:none !important; }
+
+/* ---------- 9. other services ---------- */
+.o-svc{ display:grid; gap:12px; margin-top:clamp(32px,4vw,48px); }
+@media (min-width:800px){ .o-svc{ grid-template-columns:repeat(3,1fr); gap:16px; } }
+.o-svc a{
+  display:flex; flex-direction:column; gap:10px; padding:26px 26px 24px; border-radius:4px; background:#fff;
+  border:1px solid rgba(12,12,14,.08); color:var(--o-ink); text-decoration:none; transition:border-color .25s, transform .25s;
+}
+.o-svc a:hover{ border-color:var(--o-red); transform:translateY(-3px); }
+.o-svc h3{ margin:0; font:400 clamp(26px,2.4vw,34px)/1 var(--f-display); text-transform:uppercase; color:var(--o-ink); }
+.o-svc p{ margin:0; font:400 15px/1.55 var(--f-body); color:#3b3934; }
+.o-svc span{ margin-top:auto; padding-top:8px; font:600 13px/1 var(--f-body); color:var(--o-red); }
+
+/* ---------- contact form additions ---------- */
+.form-hint{ display:block; margin-top:6px; font-size:12px; color:var(--text-mute); }
+.form-thanks{ display:none; padding:28px; border-radius:6px; background:var(--o-dark); color:#fff; }
+.form-thanks h3{ margin:0; font:400 clamp(28px,3vw,40px)/1 var(--f-display); text-transform:uppercase; color:#fff; }
+.form-thanks p{ margin:10px 0 0; color:rgba(255,255,255,.75); }
+.contact-form.is-sent .form-thanks{ display:block; }
+.contact-form.is-sent > :not(.form-thanks){ display:none; }
+
+/* ---------- pricing: packs table ---------- */
+.o-packs{ display:grid; gap:14px; margin-top:clamp(32px,4vw,52px); }
+@media (min-width:900px){ .o-packs{ grid-template-columns:repeat(3,1fr); gap:18px; } }
+.o-pack{ display:flex; flex-direction:column; padding:clamp(26px,3vw,38px); border-radius:4px; background:#fff; border:1px solid rgba(12,12,14,.08); }
+.o-pack.hot{ background:var(--o-dark); color:#f4f2ee; border-color:transparent; }
+.o-pack h3{ margin:0; font:400 clamp(30px,3vw,42px)/1 var(--f-display); text-transform:uppercase; color:inherit; }
+.o-pack .per{ margin:6px 0 0; font:600 12px/1.3 var(--f-body); letter-spacing:.14em; text-transform:uppercase; opacity:.6; }
+.o-pack .row{ margin-top:22px; padding-top:18px; border-top:1px solid rgba(12,12,14,.1); }
+.o-pack.hot .row{ border-color:rgba(244,242,238,.16); }
+.o-pack .row b{ display:block; font:400 clamp(38px,3.6vw,52px)/1 var(--f-display); color:inherit; }
+.o-pack .row > span{ display:block; margin-top:6px; font:400 14px/1.4 var(--f-body); opacity:.7; }
+.o-pack .row.save b{ color:var(--o-red); }
+.o-pack .o-btn{ margin-top:auto; }
+.o-pack .deliv{ margin:22px 0 26px; font:500 15px/1.45 var(--f-body); opacity:.85; }
+.o-note{ margin:20px 0 0; font:500 14px/1.6 var(--f-body); color:#3b3934; }
+.o-extra{ display:grid; gap:12px; margin-top:28px; }
+@media (min-width:800px){ .o-extra{ grid-template-columns:repeat(3,1fr); } }
+.o-extra div{ padding:20px 22px; border-radius:4px; border:1px dashed rgba(12,12,14,.22); font:500 15px/1.4 var(--f-body); color:var(--o-ink); }
+.o-extra small{ display:block; margin-top:6px; font:600 12px/1.3 var(--f-body); color:var(--o-red); letter-spacing:.06em; }
+
+@media (prefers-reduced-motion:reduce){
+  .o-btn, .o-proof, .o-svc a{ transition:none; }
+  .o-btn:hover, a.o-proof:hover, .o-svc a:hover{ transform:none; }
+}
+
+/* Anton has lowercase; Bebas did not. Keep every display-font heading in caps, as before. (generated from styles.css + studio.css) */
+.display,
+.brand-name,
+.mobile-menu a,
+.hero-title,
+.metric-num,
+.section-title,
+.marquee-item,
+.svc-title,
+.work-title,
+.shivaji-title,
+.contact-info h2,
+.trust-value,
+.form-heading h3,
+.footer-mega,
+.page-header h1,
+.shivaji-hero h1,
+.timeline-num,
+.circ-title,
+.process-num,
+.process-title,
+.testi-mark,
+.proof-card .testi-metric,
+.testi-quote,
+.testi-avatar,
+.founder-quote,
+.founder-sign-name,
+.qualification-line,
+.faq-q,
+.blog-card-title,
+.article-title,
+.article-lede,
+.article-body h2,
+.article-body h3,
+.article-body blockquote,
+.article-cta h3,
+.article-related h2,
+.price-amount,
+.retainer-card h3,
+table.cmp thead th,
+.case-detail-heading,
+.shero-title,
+.shero-stat b,
+.reel-cap b,
+.rail-title,
+.hx-title,
+.hx-stat b,
+.hx-banner-line,
+.swa-title,
+body.studio .section-title,
+body.studio .hx-title,
+body.studio .swa-title,
+body.studio .hx-banner-line,
+body.studio .page-header h1,
+body.studio h1,
+body.studio h2,
+body.studio .hx-stat b,
+body.studio .testi-metric em,
+body.studio .svc-title,
+body.studio .work-title,
+body.studio .rail-title,
+body.studio .blog-card-title,
+body.studio .brand-name,
+body.studio h3,
+.fnd-fact b{ text-transform:uppercase; }
+
+/* ---------- fixes ---------- */
+body.studio .o-red .o-h em{ color:var(--o-dark); }
+body.studio .o-red .o-eyebrow{ color:#fff; opacity:.9; }
+.o-price .ln{ display:block; }
+
+/* ---------- polish pass (17 rules) ---------- */
+/* buttons never wrap */
+.btn, .o-btn, .nav-cta, .mobile-sticky-btn, .o-cur button{ white-space:nowrap; }
+/* keep a visible focus ring */
+body.studio a:focus-visible, body.studio button:focus-visible, body.studio summary:focus-visible,
+body.studio input:focus-visible, body.studio select:focus-visible, body.studio textarea:focus-visible{
+  outline:2px solid var(--o-red); outline-offset:3px; border-radius:4px;
+}
+/* no thin, small text */
+body.studio .section-num, .o-eyebrow{ font-size:12px; font-weight:600; }
+body.studio .hx-stat span, .o-stats div, .o-proof small, .o-tiles-cap{ font-size:12px; font-weight:600; }
+body.studio .form-field label{ font-size:12.5px; font-weight:600; letter-spacing:.06em; }
+body.studio .contact-method-label, body.studio .trust-label{ font-size:12px; font-weight:600; }
+/* numbers in code read clearly */
+code, pre, kbd, samp{ font-variant-numeric:slashed-zero; }
+/* hang opening quote marks so the text edge stays straight */
+.hang, .rv-text, blockquote > p:first-child{ text-indent:-.42em; }
+@supports (hanging-punctuation:first){ .hang, .rv-text, blockquote > p:first-child{ text-indent:0; hanging-punctuation:first; } }
+/* shadows tinted with the surface colour, never flat grey */
+.o-proof:hover, a.o-proof:hover{ box-shadow:0 24px 50px -28px rgba(60,40,30,.38); }
+.o-svc a:hover{ box-shadow:0 18px 40px -26px rgba(227,32,46,.35); }
+/* nothing scrolls sideways */
+html, body{ overflow-x:clip; }
+/* full screens in svh, so phone toolbars don't jump the layout */
+@media (prefers-reduced-motion:no-preference){
+  .hx{ height:280svh; }
+  @media (max-width:768px){ .hx{ height:210svh; } }
+}
+
+/* dark pack card: flip the text tokens like the dark sections */
+body.studio .o-pack.hot{
+  --text:#f4f2ee; --text-dim:rgba(244,242,238,.7); --text-mute:rgba(244,242,238,.5);
+}
+body.studio .o-pack.hot h3, body.studio .o-pack.hot p, body.studio .o-pack.hot b{ color:#f4f2ee; }
+body.studio .o-pack.hot .row.save b{ color:var(--o-red); }
+body.studio .o-pack p{ color:inherit; }
+#packs .o-cur{ margin:6px 0 0; }
+#packs .o-packs{ margin-top:22px; }
+
+/* region line: India pricing or international pricing, one at a time */
+.o-region{ margin:0; font:500 14px/1.5 var(--f-body); color:inherit; opacity:.75; }
+.o-region button{
+  margin-left:6px; padding:10px 4px; min-height:40px; border:0; background:none; color:inherit; cursor:pointer;
+  font:600 14px/1.5 var(--f-body); text-decoration:underline; text-underline-offset:3px;
+}
+.o-region button:hover{ color:var(--o-red); }
+#packs .o-region{ margin-top:4px; }
+body.studio .o-dark .o-close{ color:#f4f2ee; }
