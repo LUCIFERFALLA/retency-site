@@ -219,6 +219,17 @@
           throw new Error(`${res.status}: ${errBody}`);
         }
 
+        // Email the lead too (best effort: Airtable already has it, so a mail hiccup loses nothing)
+        if (isNew) {
+          try {
+            fetch('/api/contact', {
+              method: 'POST', keepalive: true,
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(Object.assign({}, d, { page: location.pathname + location.search })),
+            }).catch(() => {});
+          } catch (e) {}
+        }
+
         // Lead fires only here, after the record is saved, and only if a Meta Pixel is on the page
         if (typeof window.fbq === 'function') {
           window.fbq('track', 'Lead', { content_name: 'Free ad ideas' });
