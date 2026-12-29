@@ -8,3 +8,6 @@ node_modules/
 
 # Internal SEO audit reports (not for deploy)
 retency.in-audit/
+
+# local Claude Code preview settings (machine-specific)
+.claude/
